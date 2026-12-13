@@ -1,0 +1,41 @@
+{
+  "walk": {
+    "distanceMetres": 586.4982041745744,
+    "etaSeconds": 434.44311420338846,
+    "roads": [
+      "residential",
+      "footway",
+      "10th Cross Road",
+      "5th Temple Street",
+      "11th Cross Road",
+      "5th Cross Road",
+      "11th C Cross Road"
+    ]
+  },
+  "car": {
+    "distanceMetres": 587.1806418338671,
+    "etaSeconds": 82.92551201612265,
+    "roads": [
+      "residential",
+      "2nd Temple Street",
+      "10th Cross Road",
+      "5th Temple Street",
+      "11th Cross Road",
+      "5th Cross Road",
+      "11th C Cross Road"
+    ]
+  },
+  "bike": {
+    "distanceMetres": 587.1806418338671,
+    "etaSeconds": 139.80491472234925,
+    "roads": [
+      "residential",
+      "2nd Temple Street",
+      "10th Cross Road",
+      "5th Temple Street",
+      "11th Cross Road",
+      "5th Cross Road",
+      "11th C Cross Road"
+    ]
+  }
+}

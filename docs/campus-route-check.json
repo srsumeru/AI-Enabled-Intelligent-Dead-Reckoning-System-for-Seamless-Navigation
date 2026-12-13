@@ -1,0 +1,42 @@
+{
+  "walk": {
+    "screenshotDistanceMetres": 116.43991905089351,
+    "screenshotGapsMetres": [
+      0.1707453656695575,
+      26.706928227746925
+    ],
+    "internalDistanceMetres": 278.85698852666224,
+    "roads": [
+      "1368341311",
+      "1510483620",
+      "204638949",
+      "655840340"
+    ]
+  },
+  "car": {
+    "screenshotDistanceMetres": 102.95259716883601,
+    "screenshotGapsMetres": [
+      0.1707453656695575,
+      37.851655251644516
+    ],
+    "internalDistanceMetres": 559.7367041696008,
+    "roads": [
+      "1368341311",
+      "1510483620",
+      "204638950"
+    ]
+  },
+  "bike": {
+    "screenshotDistanceMetres": 102.95259716883601,
+    "screenshotGapsMetres": [
+      0.1707453656695575,
+      37.851655251644516
+    ],
+    "internalDistanceMetres": 559.7367041696008,
+    "roads": [
+      "1368341311",
+      "1510483620",
+      "204638950"
+    ]
+  }
+}

@@ -1,0 +1,10 @@
+const fs=require('node:fs'),vm=require('node:vm'),path=require('node:path'),assert=require('node:assert/strict');
+const Core=require('../web/core.js'),web=path.resolve(__dirname,'../web'),map=JSON.parse(fs.readFileSync(path.join(web,'maps/malleshwaram.navmap.json')));let result;
+const context=vm.createContext({NavCore:Core,importScripts(){},postMessage:value=>result=value,console});
+vm.runInContext(fs.readFileSync(path.join(web,'routing-worker.js'),'utf8'),context);
+context.onmessage({data:{type:'map',data:map}});
+context.onmessage({data:{type:'route',id:99,points:[{lat:13.0000,lon:77.5720},{lat:13.0025,lon:77.5745}]}});
+assert.equal(result.id,99);assert.ok(result.results.walk.distance>580&&result.results.walk.distance<600);assert.ok(result.results.car.distance>580&&result.results.car.distance<600);assert.ok(result.results.bike.distance>580&&result.results.bike.distance<600);
+const output={};for(const [mode,route]of Object.entries(result.results))output[mode]={distanceMetres:route.distance,etaSeconds:route.seconds,roads:[...new Set(route.edges.map(e=>e.name))]};
+fs.writeFileSync(path.resolve(__dirname,'../docs/real-route-check.json'),JSON.stringify(output,null,2));
+console.log('PASS: actual routing-worker handler computes real Malleshwaram routes and ETA for walking, driving and cycling without network access.');

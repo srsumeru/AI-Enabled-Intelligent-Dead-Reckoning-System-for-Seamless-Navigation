@@ -1,0 +1,11 @@
+{
+  "from": {
+    "lat": 13,
+    "lon": 77.572
+  },
+  "to": {
+    "lat": 13.0025,
+    "lon": 77.5745
+  },
+  "description": "Real street endpoints within the bundled Malleshwaram OpenStreetMap extract. These are route-planning coordinates, not a sensor replay."
+}

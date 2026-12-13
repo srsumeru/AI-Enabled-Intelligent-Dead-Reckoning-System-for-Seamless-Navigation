@@ -1,0 +1,25 @@
+AI-ENABLED INTELLIGENT DEAD RECKONING SYSTEM FOR SEAMLESS NAVIGATION
+IntelliNav — V3.1 Campus Fix
+
+1. Extract the entire ZIP. Open the folder containing web and IntelliNav_V3.jar.
+2. Install Java 17+ (a full JDK is needed only to rebuild Java).
+3. Windows: open run.bat. macOS/Linux: run sh run.sh.
+4. Open http://localhost:8084. Keep the host window open.
+5. Select From and Destination, choose a travel mode and find a route.
+6. Enable campus access only when you have physical permission to use those roads.
+7. For actual phone navigation, open a valid HTTPS URL or Android localhost over USB.
+8. Grant location and motion separately. Keep the page visible and the phone aligned.
+9. Stop the local host with Ctrl+C. Stop Funnel separately using docs/HOSTING.md.
+
+VS Code: open this complete folder; Terminal > New Terminal > ./run.bat (Windows).
+Spring Tools/Eclipse: plain Java Application, not a Maven or Spring Boot project.
+Build: build.bat or sh build.sh. Tests: test.bat or sh test.sh (Java, Node 18+, Python 3).
+
+This is the previous V3 Campus Fix version, not the later minimal final prototype.
+The V3 application and maps are preserved. No dashboard, manual stride calibration,
+reference accuracy report, voice directions or private group rooms are included here.
+RNSIT opens by default; the original Malleshwaram region remains available in this V3.
+
+Full instructions: README.md and docs/USER_MANUAL.md.
+Phone setup: docs/PHONE_SETUP.md. Hardware: docs/HARDWARE.md.
+Hosting/shutdown: docs/HOSTING.md. Problems: docs/TROUBLESHOOTING.md.
