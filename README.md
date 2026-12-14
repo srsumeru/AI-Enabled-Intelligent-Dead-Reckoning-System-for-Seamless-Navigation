@@ -69,9 +69,13 @@ Then run `run.bat` on Windows or `sh run.sh` on macOS/Linux.
 
 Android and iPhone browsers can open the HTTPS app, subject to their sensor support and permissions. Windows can host and plan routes; many laptops lack GPS, compass and motion hardware. USB pairing is Android-specific. Each phone using the main page uses its own device location. V3 has no four-person shared map room, and four-device reliability is a field-test requirement.
 
-## License and map data
+## NLS open-source licence and map data
 
-Original application code and repository documentation are under the **[MIT License](LICENSE)**, following the licensing structure used for MediHive. OpenStreetMap extracts and derived map bundles retain **ODbL 1.0**, separately from the application licence. Retain their source data and attribution. See [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md).
+**[NLS Open Source License - Nobugaki Labs Sumeru](LICENSE)** is this project's licensing brand. The original application code and repository documentation use the standard **MIT open-source terms**, without additional restrictions. You may use, modify and redistribute the code, including commercially, while retaining the required copyright and licence notices.
+
+The repository remains public and open source. NLS does not require payment or separate permission for uses allowed by the MIT terms. GitHub may identify the underlying licence as MIT; NLS is not a separate OSI-approved licence.
+
+OpenStreetMap extracts and derived map bundles retain **ODbL 1.0**, separately from the application licence. Retain their source data and attribution. See [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md).
 
 No guaranteed positioning accuracy, zero-bug result, trained AI model or completed physical-device study is claimed. A* is heuristic graph search; V3 stride adaptation uses measured rules. The following technical reference describes the preserved V3 implementation.
 
